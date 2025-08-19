@@ -1,0 +1,60 @@
+/* Reset & default */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* Default background */
+body {
+    background: url("../images/attendance_bg.jpg") no-repeat center center fixed;
+    background-size: cover;
+}
+
+/* Page-specific pleasant gradients */
+body.register-page {
+    background: linear-gradient(120deg, rgba(0, 191, 255, 0.6), rgba(135, 206, 250, 0.6)),
+                url("../images/attendance_bg.jpg") no-repeat center center fixed;
+    background-size: cover;
+}
+
+body.train-page {
+    background: linear-gradient(120deg, rgba(144, 238, 144, 0.6), rgba(60, 179, 113, 0.6)),
+                url("../images/attendance_bg.jpg") no-repeat center center fixed;
+    background-size: cover;
+}
+
+body.auto-attendance-page {
+    background: linear-gradient(120deg, rgba(255, 215, 0, 0.6), rgba(255, 165, 0, 0.6)),
+                url("../images/attendance_bg.jpg") no-repeat center center fixed;
+    background-size: cover;
+}
+
+body.manual-page {
+    background: linear-gradient(120deg, rgba(173, 216, 230, 0.6), rgba(0, 191, 255, 0.6)),
+                url("../images/attendance_bg.jpg") no-repeat center center fixed;
+    background-size: cover;
+}
+
+body.admin-page {
+    background: linear-gradient(120deg, rgba(255, 182, 193, 0.6), rgba(255, 105, 180, 0.6)),
+                url("../images/attendance_bg.jpg") no-repeat center center fixed;
+    background-size: cover;
+}
+
+/* Card styling */
+.card {
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.95);
+}
+.navbar-dark .navbar-nav .nav-link {
+    color: white !important;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover {
+    color: #ffd700 !important; /* gold hover */
+}
+
+.navbar-dark .navbar-brand {
+    color: white !important;
+}
